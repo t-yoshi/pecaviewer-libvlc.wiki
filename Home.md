@@ -4,9 +4,9 @@ debian9上でコンパイルした。
 
 ### 上記以外のTips
 
-#### msgfmt, bisonが必要: 
+#### コンパイル時に必要なツール類: 
 `
-apt install gettext bison
+apt install gettext bison meson nasm 
 `
 
 #### AndroidSDKのライセンス承諾を一括で行う方法: 
